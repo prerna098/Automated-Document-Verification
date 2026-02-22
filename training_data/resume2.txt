@@ -1,0 +1,74 @@
+Jane Smith
+Data Scientist
+Email: jane.smith@email.com
+Phone: +1-555-987-6543
+Portfolio: github.com/janesmith
+
+PROFESSIONAL SUMMARY
+Data Scientist with 4 years of experience in machine learning and statistical analysis
+Expertise in Python, R, and SQL
+Strong background in predictive modeling and data visualization
+
+EDUCATION
+Master of Science in Data Science
+University of California, Berkeley | 2019-2021
+GPA: 3.9/4.0
+Thesis: Predictive Analytics for Healthcare
+
+Bachelor of Science in Statistics
+University of Michigan | 2015-2019
+GPA: 3.8/4.0
+Dean's List: 6 semesters
+
+WORK EXPERIENCE
+Senior Data Scientist
+Amazon Web Services | Seattle, WA | 2021-Present
+- Developed machine learning models for customer behavior prediction
+- Led data science team of 3 analysts
+- Improved model accuracy by 25% using ensemble methods
+- Built real-time data processing pipeline using Apache Spark
+
+Data Analyst
+IBM Analytics | Chicago, IL | 2019-2021
+- Created predictive models for sales forecasting
+- Analyzed large datasets using Python and R
+- Developed interactive dashboards with Tableau
+- Collaborated with cross-functional teams on data-driven projects
+
+TECHNICAL SKILLS
+Programming: Python, R, SQL, Java
+Machine Learning: Scikit-learn, TensorFlow, PyTorch, Keras
+Data Visualization: Tableau, Power BI, Matplotlib, Seaborn
+Big Data: Apache Spark, Hadoop, Hive
+Cloud: AWS, Azure, Google Cloud Platform
+Databases: PostgreSQL, MongoDB, MySQL
+
+PROJECTS
+Customer Churn Prediction
+- Built classification model using XGBoost and Random Forest
+- Achieved 89% accuracy in predicting customer churn
+- Deployed model using Flask API on AWS
+
+Sentiment Analysis Tool
+- Developed NLP pipeline using NLTK and spaCy
+- Analyzed customer reviews from multiple platforms
+- Created real-time sentiment dashboard
+
+CERTIFICATIONS
+Google Data Analytics Professional Certificate - 2022
+AWS Certified Machine Learning Specialist - 2023
+Microsoft Certified: Azure Data Scientist - 2023
+
+PUBLICATIONS
+"Machine Learning in Healthcare: A Comprehensive Review" - Journal of Data Science, 2022
+"Predictive Analytics for Business Intelligence" - Data Science Conference, 2021
+
+LANGUAGES
+English (Native)
+Spanish (Professional Working)
+French (Elementary)
+
+AWARDS AND HONORS
+Best Data Science Project - AWS Hackathon 2022
+Employee of the Quarter - Amazon 2022
+Academic Excellence Award - UC Berkeley 2021

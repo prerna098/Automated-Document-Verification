@@ -1,0 +1,64 @@
+John Doe
+Software Engineer
+Email: john.doe@email.com
+Phone: +1-555-123-4567
+LinkedIn: linkedin.com/in/johndoe
+
+SUMMARY
+Experienced software engineer with 5+ years in full-stack development
+Proficient in Python, JavaScript, and cloud technologies
+Strong background in machine learning and AI
+
+EDUCATION
+Master of Science in Computer Science
+Stanford University | 2018-2020
+GPA: 3.8/4.0
+Thesis: Deep Learning for Natural Language Processing
+
+Bachelor of Engineering in Computer Science
+MIT | 2014-2018
+GPA: 3.9/4.0
+
+EXPERIENCE
+Senior Software Engineer
+Google Inc. | Mountain View, CA | 2020-Present
+- Developed scalable microservices using Python and Go
+- Led team of 5 engineers on ML infrastructure project
+- Improved system performance by 40%
+
+Software Developer
+Microsoft Corp. | Redmond, WA | 2018-2020
+- Built REST APIs using Node.js and Express
+- Implemented CI/CD pipelines with Jenkins
+- Worked on Azure cloud services
+
+SKILLS
+Programming Languages: Python, JavaScript, Java, C++, Go
+Frameworks: React, Angular, Django, Flask, TensorFlow
+Databases: SQL, MongoDB, PostgreSQL
+Cloud: AWS, Azure, Google Cloud
+Tools: Git, Docker, Kubernetes, Jenkins
+
+PROJECTS
+Machine Learning Pipeline
+- Built end-to-end ML pipeline using TensorFlow and Keras
+- Achieved 95% accuracy in text classification
+- Deployed on AWS using Docker containers
+
+Web Application Development
+- Developed full-stack web application with React and Node.js
+- Implemented user authentication and authorization
+- Integrated payment gateway with Stripe
+
+CERTIFICATIONS
+AWS Certified Solutions Architect - 2021
+Google Cloud Professional - 2022
+Certified Kubernetes Administrator - 2023
+
+LANGUAGES
+English (Native)
+Spanish (Fluent)
+French (Basic)
+
+REFERENCES
+Available upon request

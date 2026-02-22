@@ -1,0 +1,30 @@
+Certificate of Completion
+Certificate ID: CERT2024001
+Issued To: Alice Williams
+Issued By: Technical Institute of Technology
+Date of Issue: 05/03/2024
+Certificate Type: Professional Certification
+Course Name: Advanced Machine Learning
+Duration: 6 Months
+Grade: A+
+Score: 92%
+Instructor Name: Dr. Robert Brown
+Institution Address: 789 Education Boulevard, Bangalore
+Accreditation: AICTE Approved
+Certificate Number: AICTE/2024/ML/001
+Verification Code: VER987654321
+Valid Until: 05/03/2029
+Director Signature: Prof. Sarah Johnson
+Registrar: Dr. Michael Wilson
+Official Seal: Technical Institute
+Department: Computer Science
+Batch Number: BATCH2024ML01
+Student ID: STU2024001
+Course Code: CS501
+Credits Earned: 6
+Completion Status: Successfully Completed
+Specialization: Artificial Intelligence
+Project Title: Neural Network Optimization
+Thesis Grade: Excellent
+Award Date: 15/03/2024
+Certificate Authority: Ministry of Education

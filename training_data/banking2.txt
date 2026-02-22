@@ -1,0 +1,48 @@
+HDFC Bank Statement
+Account Number: 50200012345678
+IFSC Code: HDFC0001234
+Branch Name: Andheri West, Mumbai
+Account Holder: Rajesh Kumar
+Customer ID: CUST789012
+Balance: ₹2,50,000.00
+Date: 20/01/2024
+
+Transaction Details
+Date Description Debit Credit Balance
+15/01/24 Salary Credit 50000 250000
+16/01/24 ATM Withdrawal 5000 245000
+17/01/24 Online Transfer 10000 235000
+18/01/24 Cheque Deposit 15000 250000
+19/01/24 UPI Payment 2000 248000
+
+Account Summary
+Opening Balance: ₹2,02,000.00
+Total Credits: ₹65,000.00
+Total Debits: ₹19,000.00
+Closing Balance: ₹2,48,000.00
+
+Bank Details
+Bank Name: HDFC Bank Ltd
+Address: 123 Linking Road, Andheri West, Mumbai 400053
+Phone: 022-26781234
+Email: support@hdfcbank.com
+MICR Code: 400240008
+RTGS: HDFC0001234
+NEFT: HDFC0001234
+
+Account Information
+Account Type: Savings Account
+Account Category: Regular Savings
+Interest Rate: 3.5% per annum
+Minimum Balance: ₹10,000.00
+Last Updated: 20/01/2024 11:30 AM
+
+Card Details
+Debit Card: **** **** **** 1234
+Credit Card: **** **** **** 5678
+Card Expiry: 12/26
+
+Contact Information
+Mobile: +91-9876543210
+Email: rajesh.kumar@email.com
+Address: 456 Park Street, Mumbai 400050

@@ -1,0 +1,25 @@
+Bank Account Statement
+Account Number: 123456789012
+IFSC Code: SBIN0001234
+Branch Name: Main Branch Delhi
+Account Holder: John Smith
+Balance: $50,000.00
+Date: 15/01/2024
+Transaction History
+Deposit Salary 5000
+Withdrawal ATM 2000
+Transfer Online 1500
+Bank Statement Summary
+Total Credits 15000
+Total Debits 8000
+Net Balance 52000
+Passbook Entry Number: PB2024015
+MICR Code: 110002008
+Customer ID: CUST987654
+Account Type: Savings Account
+Bank Address: 123 Banking Avenue, New Delhi
+Phone: +91-9876543210
+Email: john.smith@email.com
+Interest Rate: 4.5% per annum
+Last Transaction: 14/01/2024
+Available Balance: 48500.00

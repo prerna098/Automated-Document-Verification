@@ -1,0 +1,36 @@
+Tax Invoice
+Invoice Number: INV202400123
+Invoice Date: 20/01/2024
+Due Date: 05/02/2024
+Seller Name: XYZ Electronics Pvt Ltd
+Seller Address: 123 Market Street, Pune
+GSTIN: 27AAAPL1234C1ZV
+PAN: AAAPL1234C
+Buyer Name: ABC Corporation
+Buyer Address: 456 Business Park, Mumbai
+State: Maharashtra
+Place of Supply: Maharashtra
+Payment Terms: 30 Days
+Item Description Quantity Rate Amount
+Laptop Dell XPS 15 1 85000 85000
+Mouse Wireless 2 1500 3000
+Keyboard Mechanical 1 4500 4500
+Monitor 27 inch 2 25000 50000
+Subtotal 142500
+CGST 9% 12825
+SGST 9% 12825
+IGST 0% 0
+Total Amount 168150
+Amount in Words: Rupees One Lakh Sixty Eight Thousand One Hundred Fifty Only
+Bank Details: Bank of India A/c No: 987654321 IFSC: BKID0001234
+Authorized Signatory: John Manager
+Contact: +91-9876543210
+Email: accounts@xyzelectronics.com
+Website: www.xyzelectronics.com
+Invoice Type: Tax Invoice
+Reverse Charge: No
+Dispatch Through: Courier
+Transporter ID: TRANS123456
+Vehicle Number: MH12AB1234
+E-Way Bill: EWB123456789012
+HSN Code: 8471

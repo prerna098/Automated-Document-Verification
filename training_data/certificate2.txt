@@ -1,0 +1,80 @@
+CERTIFICATE OF COMPLETION
+Certificate ID: CERT/2024/ML/001
+Date of Issue: 05/03/2024
+
+AWARDED TO
+Name: Sarah Johnson
+Student ID: STU2024001
+Course: Advanced Machine Learning
+Batch: ML-2024-B01
+
+ISSUING AUTHORITY
+Institution: Data Science Academy
+Address: 789 Education Boulevard, Bangalore 560001
+Phone: +91-80-26781234
+Email: info@datascienceacademy.in
+Website: www.datascienceacademy.in
+
+COURSE DETAILS
+Program Name: Professional Certificate in Machine Learning
+Duration: 6 Months (January 2024 - June 2024)
+Mode: Online + Weekend Workshops
+Total Hours: 180 Hours
+Credits: 12 Credits
+
+PERFORMANCE DETAILS
+Final Grade: A+
+Overall Score: 92.5%
+Project Score: 95%
+Assignment Score: 90%
+Exam Score: 92%
+
+PROJECT DETAILS
+Project Title: Real-time Face Recognition System
+Technology Stack: Python, OpenCV, TensorFlow
+Project Duration: 8 Weeks
+Project Grade: Excellent
+
+CURRICULUM COVERED
+Module 1: Python for Data Science
+Module 2: Machine Learning Fundamentals
+Module 3: Deep Learning with TensorFlow
+Module 4: Computer Vision Applications
+Module 5: Natural Language Processing
+Module 6: MLOps and Deployment
+
+INSTRUCTOR DETAILS
+Lead Instructor: Dr. Robert Brown
+Qualification: PhD in Machine Learning
+Experience: 15+ Years in Industry
+Email: robert.brown@datascienceacademy.in
+
+VERIFICATION DETAILS
+Verification Code: VER987654321
+Certificate URL: verify.datascienceacademy.in/CERT/2024/ML/001
+QR Code: Available on certificate
+
+ACCREDITATION
+Accredited by: National Board of Accreditation
+Accreditation Number: NBA-2024-ML-001
+Valid Until: 05/03/2029
+
+SIGNATURES
+Director: Prof. Michael Wilson
+Signature: [Digital Signature]
+Date: 05/03/2024
+
+Registrar: Dr. Emily Chen
+Signature: [Digital Signature]
+Date: 05/03/2024
+
+OFFICIAL SEAL
+Institution Seal: Data Science Academy
+Certificate Number: NBA/2024/ML/001
+Watermark: Holographic Security Feature
+
+ADDITIONAL INFORMATION
+Certificate Type: Professional Certificate
+Language: English
+Certificate Format: Digital + Physical
+Security Features: QR Code, Hologram, Digital Signature

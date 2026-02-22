@@ -1,0 +1,30 @@
+Legal Document
+Agreement Number: LEG2024001
+Stamp Duty Value: Rs. 5000
+Serial Number: SN987654321
+Registration Number: REG20240123456
+Purchaser Name: Robert Johnson
+Seller Name: ABC Properties Ltd
+Issue Date: 10/02/2024
+Registration Date: 12/02/2024
+State: Maharashtra
+District: Mumbai
+Property Address: 456 Legal Street, Bandra, Mumbai
+Property Type: Residential Apartment
+Area: 1200 sq.ft
+Consideration Amount: Rs. 1,50,00,000
+Stamp Duty Paid: Rs. 7,50,000
+Registration Fee: Rs. 30,000
+Witness 1: William Smith
+Witness 2: Sarah Davis
+Notary Public: Notary John Doe
+Document Type: Sale Agreement
+Jurisdiction: High Court of Bombay
+Clause 1: Sale and Purchase
+Clause 2: Payment Terms
+Clause 3: Possession Date
+Clause 4: Title Guarantee
+Clause 5: Indemnity
+Authority: Sub-Registrar, Bandra
+Document ID: DOC/2024/001234
+Legal Counsel: Advocate Rajesh Kumar
